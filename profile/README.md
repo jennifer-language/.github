@@ -56,7 +56,8 @@ import "@deckyard/oauthext/" as oauthext;
 
 Every published deck is in the
 [deck registry](https://registry.jennifer-lang.dev/browse); most are
-maintained at [Deckyard](https://github.com/deckyard).
+curated and community-maintained at [Deckyard](https://github.com/deckyard)
+and [Skiffyard](https://github.com/skiffyard).
 
 ## Demos
 
@@ -64,6 +65,9 @@ maintained at [Deckyard](https://github.com/deckyard).
   multiplayer snake game for the Linux console, over UDP and TCP
 - [`demo-micrograd`](https://github.com/jennifer-language/demo-micrograd) - a
   scalar reverse-mode autodiff engine
+- [`demo-microgpt`](https://github.com/jennifer-language/demo-microgpt) - a
+  char-level GPT trained on names, on a scalar autograd engine (a port of
+  Karpathy's microGPT)
 - [`demo-distributed`](https://github.com/jennifer-language/demo-distributed) -
   a distributed computing framework: a master schedules prioritised tasks to
   workers that find it on the local network
