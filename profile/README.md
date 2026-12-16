@@ -7,7 +7,7 @@
 
 # Jennifer - a batteries-included programming language
 
-Jennifer is an interpreted language for real tools: 43 built-in libraries and
+Jennifer is an interpreted language for real tools: 48 built-in libraries and
 72 modules - SQL, JSON / YAML / TOML / XML, HTTP client and server, mail,
 crypto, MQTT, S3, MCP and more - in **one self-contained static binary**, with
 no runtime to install and no dependency tree to resolve. Its design is strict
@@ -34,7 +34,7 @@ Windows builds come with every
 | [`jennifer`](https://github.com/jennifer-language/jennifer) | The interpreter (Go, plus an embeddable TinyGo build), its built-in libraries and modules, and the docs |
 | [`jvc`](https://github.com/jennifer-language/jvc) | The deck manager: resolves, pins and vendors decks into a project, and publishes them |
 | [`registry`](https://github.com/jennifer-language/registry) | The deck registry: the index `jvc` resolves against, and its operator CLI |
-| [`grimoire`](https://github.com/jennifer-language/grimoire) | A documentation site and a printable PDF from a directory of Markdown; builds every deck's manual. Plugins: [`grimoire-katex`](https://github.com/jennifer-language/grimoire-katex), [`grimoire-mermaid`](https://github.com/jennifer-language/grimoire-mermaid) |
+| [`grimoire`](https://github.com/jennifer-language/grimoire) | A documentation site and a printable PDF from a directory of Markdown; builds every deck's manual. Plugins: [`grimoire-katex`](https://github.com/mplx/grimoire-katex), [`grimoire-mermaid`](https://github.com/mplx/grimoire-mermaid) |
 | [`cantrip`](https://github.com/jennifer-language/cantrip) | Markdown slide decks: an HTML slideshow and a PDF from one file |
 | [`academy`](https://github.com/jennifer-language/academy) | Talks that teach Jennifer, written by its users as cantrip slide decks: [academy.jennifer-lang.dev](https://academy.jennifer-lang.dev/) |
 | [`website`](https://github.com/jennifer-language/website) | www.jennifer-lang.dev, served by a Jennifer program |
