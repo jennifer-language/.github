@@ -36,6 +36,7 @@ Windows builds come with every
 | [`registry`](https://github.com/jennifer-language/registry) | The deck registry: the index `jvc` resolves against, and its operator CLI |
 | [`grimoire`](https://github.com/jennifer-language/grimoire) | A documentation site and a printable PDF from a directory of Markdown; builds every deck's manual. Its preprocessors, maths and diagrams among them, are [`shared-plugins`](https://github.com/jennifer-language/shared-plugins), which Cantrip ships too |
 | [`cantrip`](https://github.com/jennifer-language/cantrip) | Markdown slide decks: an HTML slideshow and a PDF from one file |
+| [`lore`](https://github.com/jennifer-language/lore) | A small wiki in an SQL database: Markdown, MyST and reStructuredText pages with every revision, exported as files, a site or a PDF: [lore.jennifer-lang.dev](https://lore.jennifer-lang.dev/) |
 | [`academy`](https://github.com/jennifer-language/academy) | Talks that teach Jennifer, written by its users as cantrip slide decks: [academy.jennifer-lang.dev](https://academy.jennifer-lang.dev/) |
 | [`website`](https://github.com/jennifer-language/website) | www.jennifer-lang.dev, served by a Jennifer program |
 | [`rosetta`](https://github.com/jennifer-language/rosetta) | Jennifer solutions to [Rosetta Code](https://rosettacode.org/) tasks, each formatted, linted, run and compared with its expected output on every release |
