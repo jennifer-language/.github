@@ -34,8 +34,8 @@ Windows builds come with every
 | [`jennifer`](https://github.com/jennifer-language/jennifer) | The interpreter (Go, plus an embeddable TinyGo build), its built-in libraries and modules, and the docs |
 | [`jvc`](https://github.com/jennifer-language/jvc) | The deck manager: resolves, pins and vendors decks into a project, and publishes them |
 | [`registry`](https://github.com/jennifer-language/registry) | The deck registry: the index `jvc` resolves against, and its operator CLI |
-| [`grimoire`](https://github.com/jennifer-language/grimoire) | A documentation site and a printable PDF from a directory of Markdown; builds every deck's manual. Its preprocessors, maths and diagrams among them, are [`shared-plugins`](https://github.com/jennifer-language/shared-plugins), which Cantrip ships too |
-| [`cantrip`](https://github.com/jennifer-language/cantrip) | Markdown slide decks: an HTML slideshow and a PDF from one file |
+| [`grimoire`](https://github.com/jennifer-language/grimoire) | A documentation site and a printable PDF from a directory of Markdown; builds every deck's manual: [grimoire.jennifer-lang.dev](https://grimoire.jennifer-lang.dev/). Its preprocessors, maths and diagrams among them, are [`shared-plugins`](https://github.com/jennifer-language/shared-plugins), which Cantrip ships too |
+| [`cantrip`](https://github.com/jennifer-language/cantrip) | Markdown slide decks: an HTML slideshow and a PDF from one file: [cantrip.jennifer-lang.dev](https://cantrip.jennifer-lang.dev/) |
 | [`lore`](https://github.com/jennifer-language/lore) | A small wiki in an SQL database: Markdown, MyST and reStructuredText pages with every revision, exported as files, a site or a PDF: [lore.jennifer-lang.dev](https://lore.jennifer-lang.dev/) |
 | [`academy`](https://github.com/jennifer-language/academy) | Talks that teach Jennifer, written by its users as cantrip slide decks: [academy.jennifer-lang.dev](https://academy.jennifer-lang.dev/) |
 | [`website`](https://github.com/jennifer-language/website) | www.jennifer-lang.dev, served by a Jennifer program |
